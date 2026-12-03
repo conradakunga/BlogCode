@@ -34,7 +34,7 @@ Code for the examples on my blog - [https://conradakunga.com/blog](https://conra
 
 ## September
 
-**19 September 2026** [Skipping Unit Tests in C# & .NET](https://www.conradakunga.com/blog/skipping-unit-tests-in-c-net/) - Skipping Unit Tests. 
+**19 September 2026** [Skipping Unit Tests in C# & .NET](https://www.conradakunga.com/blog/skipping-unit-tests-in-c-net/) - Skipping Unit Tests.
 
 **15 September 2026** [.NET 11 Release Candidate - Stabilization Of Union Types](https://www.conradakunga.com/blog/net-11-release-candidate-stabilization-of-union-types/) - `Union` stabilization in .NET 11 RC 1.
 
