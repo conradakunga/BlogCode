@@ -1,6 +1,6 @@
 <Solution>
-  <Folder Name="/APIResults/">
-    <Project Path="APIResults/ApiResults.csproj" />
-  </Folder>
-  <Project Path="APITests/APITests.csproj" />
+    <Folder Name="/APIResults/">
+        <Project Path="APIResults/ApiResults.csproj"/>
+        <Project Path="APITests/APITests.csproj"/>
+    </Folder>
 </Solution>
